@@ -1,0 +1,2 @@
+
+export default function Gallery(){return <section><h2>Gallery</h2><div className='grid'>{Array.from({length:12}).map((_,i)=><div className='card' key={i}>Project {i+1}</div>)}</div></section>}

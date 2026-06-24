@@ -1,0 +1,2 @@
+
+export default function Services(){return <section><h2>Services</h2><div className='grid'><div className='card'>Kitchen Worktops</div><div className='card'>Bathrooms</div><div className='card'>Commercial</div></div></section>}

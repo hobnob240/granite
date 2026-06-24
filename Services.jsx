@@ -1,0 +1,1 @@
+export default function Component15(){return <div className='card'>Section 15</div>}

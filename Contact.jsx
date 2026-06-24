@@ -1,0 +1,2 @@
+
+export default function Materials(){return <section><h2>Materials</h2><div className='grid'><div className='card'>Quartz</div><div className='card'>Granite</div><div className='card'>Marble</div><div className='card'>Porcelain</div></div></section>}
